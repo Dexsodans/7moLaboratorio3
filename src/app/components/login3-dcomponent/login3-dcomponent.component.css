@@ -1,0 +1,42 @@
+:host {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1; /* encima del viewer 360 */
+  pointer-events: none; /* opcional, si no quieres interacciones */
+}
+
+.three-bg {
+  width: 100%;
+  height: 100%;
+}
+.login-container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.three-bg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+}
+
+.login-box {
+  position: relative;
+  z-index: 2;
+  width: 300px;
+  margin: auto;
+  top: 40%;
+  transform: translateY(-50%);
+  background: rgba(235, 229, 229, 0.6);
+  padding: 20px;
+  border-radius: 10px;
+  color: white;
+  text-align: center;
+}
