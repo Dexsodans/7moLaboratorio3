@@ -1,5 +1,6 @@
 import { Component } from '@angular/core';
-import {Entity,Scene} from 'aframe-react';
+import 'aframe'
+
 
 @Component({
   selector: 'app-login3-dcomponent',

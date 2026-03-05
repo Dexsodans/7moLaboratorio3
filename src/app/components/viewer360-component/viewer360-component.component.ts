@@ -1,12 +1,13 @@
-import { Component } from '@angular/core';
+import { Component, CUSTOM_ELEMENTS_SCHEMA } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import 'aframe';
 
 @Component({
   selector: 'app-viewer360-component',
   standalone: true,
-  imports: [],
+  imports: [CommonModule],
   templateUrl: './viewer360-component.component.html',
-  styleUrl: './viewer360-component.component.css'
+  styleUrls: ['./viewer360-component.component.css'],
+  schemas: [CUSTOM_ELEMENTS_SCHEMA]
 })
-export class Viewer360ComponentComponent {
-
-}
+export class Viewer360ComponentComponent {}
